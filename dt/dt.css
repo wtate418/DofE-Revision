@@ -89,7 +89,7 @@ header h1 {
   width: 100%;
   border-top-left-radius: 12px;
   border-top-right-radius: 12px;
-  background: linear-gradient(to right, #f59e0b, #fcd34d); /* Food colors */
+  background: linear-gradient(to right, #f59e0b, #fcd34d);
 }
 
 .flashcard:hover {
